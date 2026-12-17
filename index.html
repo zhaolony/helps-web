@@ -438,7 +438,7 @@ footer .wrap { padding-block: 24px; display: flex; gap: 10px 28px; flex-wrap: wr
   <section class="sec"><div class="wrap">
     <div class="head"><div class="kicker">Range of validity</div><h2>Known limitations</h2></div>
     <ul class="plain">
-      <li>Deep, short stiffeners under prescribed pressure peak at 0.86–1.16 of ABAQUS shell models (24 pulses, seven sections). In water impact, which keeps a shear zone of fixed length, HELPS gives 0.83–0.95 of them.</li>
+      <li>Deep, short stiffeners under prescribed pressure peak at 0.86–1.16 of ABAQUS shell models (24 pulses, seven sections). In water impact, which keeps a shear zone of fixed length, HELPS gives 0.97–1.10 of them.</li>
       <li>Near the static collapse pressure under slow loading, results are estimates; HELPS issues a warning.</li>
       <li>Beyond about a quarter-span deflection, strain localises at the clamp in finite element models, which beam-hinge theory does not represent.</li>
       <li>Plate dishing between stiffeners, tripping, web buckling and interaction between neighbouring stiffeners are not modelled.</li>
@@ -640,7 +640,7 @@ footer .wrap { padding-block: 24px; display: flex; gap: 10px 28px; flex-wrap: wr
         <div class="tablewrap"><table><thead><tr><th>Reference</th><th>Quantity</th><th>Result</th></tr></thead><tbody id="m2val">
           <tr><td>LS-DYNA ALE, 15 cases, default model</td><td>peak / permanent, mean abs. error</td><td class="num" id="ale-v04">–</td></tr>
           <tr><td>LS-DYNA ALE, 15 cases, perfectly plastic</td><td>peak / permanent, mean abs. error</td><td class="num" id="ale-pp">–</td></tr>
-          <tr><td>ABAQUS shells with acoustic water: HB4, HB1, 400 panel at 5–15 m/s (E<sub>t</sub> = 1000 MPa)</td><td>peak deflection</td><td class="num">0.83–0.95</td></tr>
+          <tr><td>ABAQUS shells with acoustic water: HB4, HB1, 400 panel at 5–15 m/s (E<sub>t</sub> = 1000 MPa)</td><td>peak deflection</td><td class="num">0.97–1.10</td></tr>
           <tr><td>Faltinsen (1997), elastic plate drop test</td><td>peak deflection</td><td class="num">8.08 against 8.1 mm</td></tr>
         </tbody></table></div>
         <p class="note">The material model of the ALE simulations is not documented, so results are given for the default hardening model and for the perfectly plastic option. HELPS predicts deflections well; its pressures are indicative.</p>
